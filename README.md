@@ -115,8 +115,10 @@ All code is kept in a single file per day for simplicity.
 | 94  | day94.cpp  | Binary Tree: Creation and Traversal                     |
 | 95  | day95.cpp  | Binary Tree problems                                    |
 | 96  | day96.cpp  | Binary Tree problems part 2                             |
-| 97  | day97.cpp  | Binary Tree problems part 3                             |
-| 98  | day98.cpp  | Iterative traversals: preorder, inorder, postorder      |
+| 97  | day97.cpp  | Binary Tree views: left, right, top, bottom             |
+| 98  | day98.cpp  | BT Iterative traversals: preorder, inorder, postorder   |
+| 99  | day99.cpp  | Construct BT from pre,in and in,post order traversals   |
+| 100 | day100.cpp | BT traversals: vertical, diagonal and boundary          |
 
 ---
 (More days will be added as I progress 🚀)
