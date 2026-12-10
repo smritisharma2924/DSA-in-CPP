@@ -119,6 +119,7 @@ All code is kept in a single file per day for simplicity.
 | 98  | day98.cpp  | BT Iterative traversals: preorder, inorder, postorder   |
 | 99  | day99.cpp  | Construct BT from pre,in and in,post order traversals   |
 | 100 | day100.cpp | BT traversals: vertical, diagonal and boundary          |
+| 101 | day101.cpp | Morris Traversal: preorder, inorder, postorder          |
 
 ---
 (More days will be added as I progress 🚀)
