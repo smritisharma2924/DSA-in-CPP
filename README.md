@@ -121,6 +121,7 @@ All code is kept in a single file per day for simplicity.
 | 100 | day100.cpp | BT traversals: vertical, diagonal and boundary          |
 | 101 | day101.cpp | Morris Traversal: preorder, inorder, postorder          |
 | 102 | day102.cpp | BT hard problems: Burning Tree, Max path sum            |
+| 103 | day103.cpp | Introduction to Binary Search Tree                      |
 
 ---
 (More days will be added as I progress 🚀)
