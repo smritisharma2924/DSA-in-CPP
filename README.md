@@ -123,6 +123,7 @@ All code is kept in a single file per day for simplicity.
 | 102 | day102.cpp | BT hard problems: Burning Tree, Max path sum            |
 | 103 | day103.cpp | Introduction to Binary Search Tree                      |
 | 104 | day104.cpp | BST Interview Problems                                  |
+| 105 | day105.cpp | BST Problems part 2                                     |
 
 ---
 (More days will be added as I progress 🚀)
